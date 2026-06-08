@@ -1,0 +1,16 @@
+{
+  "products": {
+    "asd456": {
+      "available": false,
+      "name": "RTX 3090",
+      "picture": "https://m.media-amazon.com/images/I/61wbV8oqAbL.jpg",
+      "price": 499
+    },
+    "qwe123": {
+      "available": true,
+      "name": "PC Gamer",
+      "picture": "https://pcgamermexico.com/img/c/280.jpg",
+      "price": 499
+    }
+  }
+}

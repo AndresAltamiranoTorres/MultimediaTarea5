@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "151319074442",
+    "firebase_url": "https://flutter-practica5-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "flutter-practica5",
+    "storage_bucket": "flutter-practica5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:151319074442:android:c51ea99fd58b47d2d0ff73",
+        "android_client_info": {
+          "package_name": "com.example.productes_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8poQKQ9g40KWtYAAXGxVKv7skxe_dbDs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
